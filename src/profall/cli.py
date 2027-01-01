@@ -25,7 +25,6 @@ def get_site_packages_dir() -> Path:
 @click.group()
 def cli() -> None:
     """Manage the ProfAll global profiler."""
-    pass
 
 
 @cli.command()
